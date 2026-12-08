@@ -2,489 +2,489 @@
   "daily": {
     "MES": {
       "trend": "up",
-      "pips": 669.71,
+      "pips": 660.21,
       "usd": null,
-      "pct": 0.15
+      "pct": 0.41
     },
     "MNQ": {
-      "trend": "down",
-      "pips": 3822.0,
+      "trend": "up",
+      "pips": 3747.21,
       "usd": null,
-      "pct": -0.09
+      "pct": 0.7
     },
     "MYM": {
       "trend": "up",
-      "pips": 938.29,
+      "pips": 895.14,
       "usd": null,
-      "pct": 0.24
+      "pct": 0.14
     },
     "M2K": {
       "trend": "up",
-      "pips": 563.29,
+      "pips": 563.57,
       "usd": null,
-      "pct": 0.15
+      "pct": 0.17
     },
     "MGC": {
       "trend": "up",
-      "pips": 1296.21,
+      "pips": 1287.43,
       "usd": null,
-      "pct": 0.8
+      "pct": 0.52
     },
     "SIL": {
       "trend": "up",
-      "pips": 432.9,
+      "pips": 438.99,
       "usd": null,
-      "pct": 1.35
+      "pct": 2.44
     },
     "MHG": {
       "trend": "up",
-      "pips": 316.07,
+      "pips": 337.36,
       "usd": null,
-      "pct": 0.85
+      "pct": 2.58
     },
     "MCL": {
       "trend": "up",
-      "pips": 321.07,
+      "pips": 326.5,
       "usd": null,
-      "pct": 0.64
+      "pct": 1.02
     },
     "MNG": {
-      "trend": "down",
-      "pips": 227.07,
+      "trend": "up",
+      "pips": 226.0,
       "usd": null,
-      "pct": -2.57
+      "pct": 3.6
     },
     "ES": {
       "trend": "up",
-      "pips": 669.71,
+      "pips": 660.21,
       "usd": null,
-      "pct": 0.15
+      "pct": 0.41
     },
     "NQ": {
-      "trend": "down",
-      "pips": 3822.0,
+      "trend": "up",
+      "pips": 3747.21,
       "usd": null,
-      "pct": -0.09
+      "pct": 0.7
     },
     "YM": {
       "trend": "up",
-      "pips": 938.29,
+      "pips": 895.14,
       "usd": null,
-      "pct": 0.24
+      "pct": 0.14
     },
     "RTY": {
       "trend": "up",
-      "pips": 563.29,
+      "pips": 563.57,
       "usd": null,
-      "pct": 0.15
+      "pct": 0.17
     },
     "GC": {
       "trend": "up",
-      "pips": 1296.21,
+      "pips": 1287.43,
       "usd": null,
-      "pct": 0.8
+      "pct": 0.52
     },
     "SI": {
       "trend": "up",
-      "pips": 432.9,
+      "pips": 438.99,
       "usd": null,
-      "pct": 1.35
+      "pct": 2.44
     },
     "HG": {
       "trend": "up",
-      "pips": 316.07,
+      "pips": 337.36,
       "usd": null,
-      "pct": 0.85
+      "pct": 2.58
     },
     "CL": {
       "trend": "up",
-      "pips": 321.07,
+      "pips": 326.5,
       "usd": null,
-      "pct": 0.64
+      "pct": 1.02
     },
     "NG": {
-      "trend": "down",
-      "pips": 227.07,
+      "trend": "up",
+      "pips": 226.0,
       "usd": null,
-      "pct": -2.57
+      "pct": 3.6
     },
     "RB": {
       "trend": "up",
-      "pips": 788.43,
+      "pips": 790.36,
       "usd": null,
-      "pct": 1.0
+      "pct": 1.1
     },
     "HO": {
       "trend": "up",
-      "pips": 1411.5,
+      "pips": 1456.07,
       "usd": null,
-      "pct": 0.72
+      "pct": 0.59
     },
     "PL": {
-      "trend": "up",
-      "pips": 360.43,
+      "trend": "down",
+      "pips": 343.79,
       "usd": null,
-      "pct": 2.11
+      "pct": -0.4
     },
     "ZT": {
       "trend": "down",
-      "pips": 21.57,
-      "usd": null,
-      "pct": -0.15
-    },
-    "ZF": {
-      "trend": "down",
-      "pips": 51.07,
+      "pips": 21.0,
       "usd": null,
       "pct": -0.17
     },
+    "ZF": {
+      "trend": "down",
+      "pips": 49.71,
+      "usd": null,
+      "pct": -0.21
+    },
     "ZN": {
       "trend": "down",
-      "pips": 37.64,
+      "pips": 36.93,
       "usd": null,
-      "pct": -0.16
+      "pct": -0.21
     },
     "ZB": {
       "trend": "down",
-      "pips": 33.57,
+      "pips": 32.79,
       "usd": null,
-      "pct": -0.67
+      "pct": -0.61
     },
     "UB": {
       "trend": "down",
-      "pips": 39.64,
+      "pips": 38.64,
       "usd": null,
-      "pct": -0.43
+      "pct": -0.35
     },
     "TN": {
       "trend": "down",
-      "pips": 46.57,
+      "pips": 45.93,
       "usd": null,
-      "pct": -0.28
+      "pct": -0.3
     },
     "ZC": {
       "trend": "up",
-      "pips": 36.5,
+      "pips": 35.21,
       "usd": null,
-      "pct": 3.43
+      "pct": 3.33
     },
     "ZW": {
       "trend": "up",
-      "pips": 52.71,
+      "pips": 51.14,
       "usd": null,
-      "pct": 4.66
+      "pct": 4.88
     },
     "ZS": {
-      "trend": "down",
-      "pips": 75.43,
+      "trend": "up",
+      "pips": 75.14,
       "usd": null,
-      "pct": -0.28
+      "pct": 0.18
     },
     "ZM": {
       "trend": "down",
-      "pips": 75.36,
+      "pips": 74.79,
       "usd": null,
-      "pct": -2.0
+      "pct": -2.14
     },
     "ZL": {
-      "trend": "down",
-      "pips": 126.71,
+      "trend": "up",
+      "pips": 131.79,
       "usd": null,
-      "pct": -1.33
+      "pct": 0.51
     },
     "6A": {
-      "trend": "up",
-      "pips": 55.18,
+      "trend": "down",
+      "pips": 57.11,
       "usd": null,
-      "pct": 0.27
+      "pct": -0.13
     },
     "6B": {
-      "trend": "up",
-      "pips": 75.21,
+      "trend": "flat",
+      "pips": 73.29,
       "usd": null,
-      "pct": 0.11
+      "pct": 0.02
     },
     "6C": {
       "trend": "flat",
-      "pips": 62.29,
+      "pips": 65.29,
       "usd": null,
-      "pct": -0.01
+      "pct": -0.04
     },
     "6E": {
-      "trend": "up",
-      "pips": 125.71,
+      "trend": "down",
+      "pips": 124.79,
       "usd": null,
-      "pct": 0.21
+      "pct": -0.23
     },
     "6J": {
-      "trend": "up",
-      "pips": 68.36,
+      "trend": "down",
+      "pips": 66.64,
       "usd": null,
-      "pct": 0.1
+      "pct": -0.18
     },
     "6S": {
-      "trend": "flat",
-      "pips": 89.04,
+      "trend": "down",
+      "pips": 89.0,
       "usd": null,
-      "pct": -0.03
+      "pct": -0.28
     },
     "6N": {
-      "trend": "up",
-      "pips": 40.39,
+      "trend": "flat",
+      "pips": 40.46,
       "usd": null,
-      "pct": 0.34
+      "pct": -0.02
     },
     "6M": {
-      "trend": "up",
-      "pips": 7.02,
+      "trend": "down",
+      "pips": 6.78,
       "usd": null,
-      "pct": 0.36
+      "pct": -0.18
     }
   },
   "hourly": {
     "MES": {
       "trend": "up",
-      "pips": 90.21,
+      "pips": 56.14,
       "usd": null,
-      "pct": 0.24
+      "pct": 0.19
     },
     "MNQ": {
       "trend": "up",
-      "pips": 591.64,
+      "pips": 356.29,
       "usd": null,
-      "pct": 0.32
+      "pct": 0.28
     },
     "MYM": {
       "trend": "up",
-      "pips": 113.07,
+      "pips": 81.14,
       "usd": null,
-      "pct": 0.26
+      "pct": 0.12
     },
     "M2K": {
       "trend": "up",
-      "pips": 77.79,
+      "pips": 48.5,
       "usd": null,
-      "pct": 0.25
+      "pct": 0.1
     },
     "MGC": {
-      "trend": "down",
-      "pips": 240.86,
+      "trend": "flat",
+      "pips": 161.29,
       "usd": null,
-      "pct": -0.16
+      "pct": -0.05
     },
     "SIL": {
-      "trend": "up",
-      "pips": 96.91,
+      "trend": "flat",
+      "pips": 64.07,
       "usd": null,
-      "pct": 0.24
+      "pct": 0.02
     },
     "MHG": {
-      "trend": "up",
-      "pips": 58.29,
+      "trend": "flat",
+      "pips": 45.43,
       "usd": null,
-      "pct": 0.21
+      "pct": -0.02
     },
     "MCL": {
-      "trend": "down",
-      "pips": 45.36,
+      "trend": "flat",
+      "pips": 42.36,
       "usd": null,
-      "pct": -1.27
+      "pct": 0.04
     },
     "MNG": {
       "trend": "down",
-      "pips": 28.57,
+      "pips": 23.43,
       "usd": null,
-      "pct": -0.4
+      "pct": -0.96
     },
     "ES": {
       "trend": "up",
-      "pips": 90.21,
+      "pips": 56.14,
       "usd": null,
-      "pct": 0.24
+      "pct": 0.19
     },
     "NQ": {
       "trend": "up",
-      "pips": 591.64,
+      "pips": 356.29,
       "usd": null,
-      "pct": 0.32
+      "pct": 0.28
     },
     "YM": {
       "trend": "up",
-      "pips": 113.07,
+      "pips": 81.14,
       "usd": null,
-      "pct": 0.26
+      "pct": 0.12
     },
     "RTY": {
       "trend": "up",
-      "pips": 77.79,
+      "pips": 48.5,
       "usd": null,
-      "pct": 0.25
+      "pct": 0.1
     },
     "GC": {
-      "trend": "down",
-      "pips": 240.86,
+      "trend": "flat",
+      "pips": 161.29,
       "usd": null,
-      "pct": -0.16
+      "pct": -0.05
     },
     "SI": {
-      "trend": "up",
-      "pips": 96.91,
+      "trend": "flat",
+      "pips": 64.07,
       "usd": null,
-      "pct": 0.24
+      "pct": 0.02
     },
     "HG": {
-      "trend": "up",
-      "pips": 58.29,
+      "trend": "flat",
+      "pips": 45.43,
       "usd": null,
-      "pct": 0.21
+      "pct": -0.02
     },
     "CL": {
-      "trend": "down",
-      "pips": 45.36,
+      "trend": "flat",
+      "pips": 42.36,
       "usd": null,
-      "pct": -1.27
+      "pct": 0.04
     },
     "NG": {
       "trend": "down",
-      "pips": 28.57,
+      "pips": 23.43,
       "usd": null,
-      "pct": -0.4
+      "pct": -0.96
     },
     "RB": {
-      "trend": "down",
-      "pips": 88.57,
+      "trend": "up",
+      "pips": 98.0,
       "usd": null,
-      "pct": -0.74
+      "pct": 0.16
     },
     "HO": {
-      "trend": "down",
-      "pips": 183.5,
+      "trend": "flat",
+      "pips": 152.71,
       "usd": null,
-      "pct": -0.9
+      "pct": 0.04
     },
     "PL": {
-      "trend": "up",
-      "pips": 133.43,
+      "trend": "down",
+      "pips": 89.57,
       "usd": null,
-      "pct": 0.3
+      "pct": -0.21
     },
     "ZT": {
       "trend": "flat",
-      "pips": 3.61,
+      "pips": 2.04,
       "usd": null,
-      "pct": -0.01
+      "pct": -0.0
     },
     "ZF": {
       "trend": "flat",
-      "pips": 8.21,
+      "pips": 5.07,
       "usd": null,
       "pct": -0.01
     },
     "ZN": {
       "trend": "flat",
-      "pips": 6.57,
+      "pips": 4.36,
       "usd": null,
-      "pct": 0.01
+      "pct": 0.0
     },
     "ZB": {
-      "trend": "up",
-      "pips": 6.14,
-      "usd": null,
-      "pct": 0.06
-    },
-    "UB": {
-      "trend": "up",
-      "pips": 7.14,
-      "usd": null,
-      "pct": 0.09
-    },
-    "TN": {
       "trend": "flat",
-      "pips": 7.93,
+      "pips": 4.36,
       "usd": null,
       "pct": 0.03
     },
+    "UB": {
+      "trend": "flat",
+      "pips": 4.64,
+      "usd": null,
+      "pct": 0.03
+    },
+    "TN": {
+      "trend": "flat",
+      "pips": 5.0,
+      "usd": null,
+      "pct": 0.01
+    },
     "ZC": {
       "trend": "down",
-      "pips": 5.71,
+      "pips": 4.07,
       "usd": null,
       "pct": -0.11
     },
     "ZW": {
       "trend": "down",
-      "pips": 10.64,
+      "pips": 8.93,
       "usd": null,
-      "pct": -0.21
+      "pct": -0.13
     },
     "ZS": {
-      "trend": "up",
-      "pips": 14.0,
+      "trend": "flat",
+      "pips": 10.79,
       "usd": null,
-      "pct": 0.1
+      "pct": 0.0
     },
     "ZM": {
-      "trend": "up",
-      "pips": 13.07,
+      "trend": "down",
+      "pips": 10.36,
       "usd": null,
-      "pct": 0.2
+      "pct": -0.17
     },
     "ZL": {
-      "trend": "down",
-      "pips": 33.71,
+      "trend": "flat",
+      "pips": 21.36,
       "usd": null,
-      "pct": -0.34
+      "pct": 0.02
     },
     "6A": {
-      "trend": "flat",
-      "pips": 8.71,
+      "trend": "down",
+      "pips": 14.07,
       "usd": null,
-      "pct": 0.01
+      "pct": -0.06
     },
     "6B": {
-      "trend": "flat",
+      "trend": "down",
       "pips": 9.93,
       "usd": null,
-      "pct": -0.04
+      "pct": -0.06
     },
     "6C": {
       "trend": "down",
-      "pips": 13.0,
+      "pips": 9.21,
       "usd": null,
       "pct": -0.06
     },
     "6E": {
-      "trend": "flat",
-      "pips": 19.07,
-      "usd": null,
-      "pct": 0.0
-    },
-    "6J": {
-      "trend": "flat",
-      "pips": 11.43,
-      "usd": null,
-      "pct": 0.01
-    },
-    "6S": {
       "trend": "down",
-      "pips": 16.5,
+      "pips": 18.57,
       "usd": null,
       "pct": -0.07
     },
-    "6N": {
+    "6J": {
       "trend": "flat",
-      "pips": 6.96,
+      "pips": 9.71,
       "usd": null,
-      "pct": 0.03
+      "pct": -0.04
+    },
+    "6S": {
+      "trend": "down",
+      "pips": 13.21,
+      "usd": null,
+      "pct": -0.09
+    },
+    "6N": {
+      "trend": "down",
+      "pips": 7.04,
+      "usd": null,
+      "pct": -0.15
     },
     "6M": {
-      "trend": "up",
-      "pips": 0.91,
+      "trend": "flat",
+      "pips": 0.6,
       "usd": null,
-      "pct": 0.2
+      "pct": 0.02
     }
   },
   "_meta": {
-    "updated_utc": "2026-12-07T09:45:03.065342Z",
+    "updated_utc": "2026-12-08T11:49:25.577200Z",
     "source": "Yahoo Finance via yfinance",
     "atr_period": 14
   }
