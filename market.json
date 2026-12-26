@@ -243,7 +243,7 @@
   },
   "hourly": {
     "MES": {
-      "trend": "up",
+      "trend": "flat",
       "pips": 58.07,
       "usd": null,
       "pct": 0.05
@@ -258,7 +258,7 @@
       "trend": "flat",
       "pips": 94.0,
       "usd": null,
-      "pct": 0.02
+      "pct": 0.03
     },
     "M2K": {
       "trend": "down",
@@ -294,10 +294,10 @@
       "trend": "up",
       "pips": 26.86,
       "usd": null,
-      "pct": 0.64
+      "pct": 0.68
     },
     "ES": {
-      "trend": "up",
+      "trend": "flat",
       "pips": 58.07,
       "usd": null,
       "pct": 0.05
@@ -312,7 +312,7 @@
       "trend": "flat",
       "pips": 94.0,
       "usd": null,
-      "pct": 0.02
+      "pct": 0.03
     },
     "RTY": {
       "trend": "down",
@@ -348,13 +348,13 @@
       "trend": "up",
       "pips": 26.86,
       "usd": null,
-      "pct": 0.64
+      "pct": 0.68
     },
     "RB": {
       "trend": "down",
       "pips": 117.5,
       "usd": null,
-      "pct": -0.43
+      "pct": -0.44
     },
     "HO": {
       "trend": "down",
@@ -387,22 +387,22 @@
       "pct": 0.0
     },
     "ZB": {
-      "trend": "flat",
+      "trend": "down",
       "pips": 4.21,
       "usd": null,
-      "pct": -0.03
+      "pct": -0.06
     },
     "UB": {
       "trend": "down",
       "pips": 4.86,
       "usd": null,
-      "pct": -0.12
+      "pct": -0.09
     },
     "TN": {
       "trend": "flat",
       "pips": 4.79,
       "usd": null,
-      "pct": -0.01
+      "pct": -0.03
     },
     "ZC": {
       "trend": "down",
@@ -438,13 +438,13 @@
       "trend": "down",
       "pips": 7.04,
       "usd": null,
-      "pct": -0.09
+      "pct": -0.08
     },
     "6B": {
       "trend": "flat",
       "pips": 12.79,
       "usd": null,
-      "pct": 0.04
+      "pct": 0.03
     },
     "6C": {
       "trend": "flat",
@@ -462,7 +462,7 @@
       "trend": "flat",
       "pips": 8.43,
       "usd": null,
-      "pct": -0.03
+      "pct": -0.02
     },
     "6S": {
       "trend": "flat",
@@ -474,7 +474,7 @@
       "trend": "flat",
       "pips": 6.43,
       "usd": null,
-      "pct": -0.03
+      "pct": -0.02
     },
     "6M": {
       "trend": "flat",
@@ -484,7 +484,7 @@
     }
   },
   "_meta": {
-    "updated_utc": "2026-12-25T07:38:06.891645Z",
+    "updated_utc": "2026-12-26T07:12:43.351697Z",
     "source": "Yahoo Finance via yfinance",
     "atr_period": 14
   }
